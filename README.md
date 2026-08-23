@@ -73,27 +73,6 @@ An **80:20 train-test split** was used for forecasting evaluation.
 
 These results indicate that explicitly modelling changes in volatility regimes can improve INR/USD volatility forecasting compared with a single-regime GARCH approach.
 
-## 📁 Repository Contents
-
-| File                               | Description                                                  |
-| ---------------------------------- | ------------------------------------------------------------ |
-| `super.py`                         | Python implementation of the analysis and forecasting models |
-| `dataset_inr_usd_volatility.xlsx`  | INR/USD volatility dataset                                   |
-| `returns_dataset.xlsx`             | Returns dataset used for modeling                            |
-| `model_comparison.csv`             | Model performance comparison                                 |
-| `MRS_forecast_output.csv`          | Markov Regime-Switching forecast results                     |
-| `Markov_regime_output.csv`         | Estimated regime-related outputs                             |
-| `actual_allpredictionsplot.png`    | Actual vs predicted values                                   |
-| `evaluationplot.png`               | Model evaluation visualization                               |
-| `high_low_volatility_regime.png`   | High- and low-volatility regime visualization                |
-| `cond_vol_regimeplot.png`          | Conditional volatility across regimes                        |
-| `estimated conditionalvola.png`    | Estimated conditional volatility                             |
-| `mrs_model_act_vs_pred.png`        | MRS actual vs predicted values                               |
-| `markov_exog_pred_vs_obser.png`    | Predicted vs observed values with exogenous variables        |
-| `smoothed_prob_regime1.png`        | Smoothed regime probabilities                                |
-| `inr_usd_returns_distribution.png` | INR/USD returns distribution                                 |
-| `heatmap.png`                      | Correlation heatmap                                          |
-
 ## 🔍 Key Insights
 
 The analysis demonstrates that INR/USD volatility is not constant over time and can transition between different volatility states. Modelling these regime changes provides additional information beyond a conventional single-regime volatility model.
